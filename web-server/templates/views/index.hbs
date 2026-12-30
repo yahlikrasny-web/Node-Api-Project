@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="icon" href="/img/logo-online-dictionary.webp">
+
+    <title>Words App </title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="main-content">
+        {{>header}}
+        <p>Use this site to get definitions for words!</p>
+
+        <form>
+            <input placeholder="Enter a word to search">
+            <button>Search</button>
+            <button type="button" id="random-word">Random Word</button>
+            <button type="button" id="translation">Translation</button>
+        </form>
+    </div>
+    <div id="all results">
+        <p id="message-1"></p>
+        <p id="message-2"></p>
+        <p id="message-3"></p>
+    </div>
+    <div class="translation" id="translation">
+
+        <select name="lang" id="lang">
+            <option value="en">english</option>
+            <option value="de">german</option>
+
+
+
+
+    </div>
+    {{>footer}}
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
